@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Extracted or local-only assets
+*.glb
+*.gltf
+*.pak
+*.xapk
+*.apkm
+*.apks
+*.apk
+*.so
+*.obb
+*.uasset
+*.uexp
+*.ubulk
+output/
+unpacked/
+work/
+cache/
+
+# Local-only build tools, tests, and output (not published)
+/packaging/
+/tests/
+/release/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
